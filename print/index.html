@@ -2,24 +2,12 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#1f379f" />
-    <meta name="description" content="Imprimer son arbre généalogique à partir d’un fichier GEDCOM : pyramide, éventail, ascendance et descendance. Le fichier reste dans le navigateur." />
-    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/icon-192.png" />
-    <title>Arbres à imprimer · Lignées</title>
-    <script type="module" crossorigin src="/assets/print-yUQG_P5P.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BLXQ4ufn.js">
-    <link rel="modulepreload" crossorigin href="/assets/FondCarte-C3Hy09TC.js">
-    <link rel="modulepreload" crossorigin href="/assets/mesure-CgV7LGKV.js">
-    <link rel="modulepreload" crossorigin href="/assets/qrcode-3q8FU2vx.js">
-    <link rel="stylesheet" crossorigin href="/assets/FondCarte-CMis3YvJ.css">
-    <link rel="stylesheet" crossorigin href="/assets/mesure-B0kzwSc7.css">
-    <link rel="stylesheet" crossorigin href="/assets/print-DnIH5wlz.css">
-    <link rel="stylesheet" crossorigin href="/assets/latin-600-Bg75Kdqw.css">
-    <link rel="stylesheet" crossorigin href="/assets/latin-600-BhxewFB_.css">
+    <meta name="robots" content="noindex" />
+    <title>Lignées</title>
+    <!-- L'impression est un écran du site : les anciennes adresses (/print/, /print/#/options) y mènent -->
+    <script>location.replace('/#/print' + location.hash.replace(/^#\/?/, '/').replace(/\/$/, ''))</script>
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
-    <div id="app"></div>
+    <p><a href="/#/print">Imprimer un arbre</a></p>
   </body>
 </html>
