@@ -8,6 +8,8 @@
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/icon-masque-512.png" />
     <title>gen.ici.be</title>
+    <!-- Clair ou sombre, si le visiteur a choisi (src/lib/theme.ts) : avant le premier affichage, pour que la page ne clignote pas -->
+    <script>try { const t = JSON.parse(localStorage.getItem('lignees.theme')); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t } catch {}</script>
     <!-- Carte de partage ; l'image vient de scripts/carte-partage.html. Les réseaux ignorent ce qui suit le # : une seule carte pour tout le site -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="gen.ici.be" />
@@ -21,9 +23,9 @@
     <meta property="og:image:alt" content="Le logo « gen » et un arbre généalogique en éventail, une couleur par branche" />
     <meta property="og:locale" content="fr_BE" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/main-BVtlTdHI.js"></script>
+    <script type="module" crossorigin src="/assets/main-CkCLpNyB.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/qrcode-SRDddYVZ.js">
-    <link rel="stylesheet" crossorigin href="/assets/main-DQSIVofB.css">
+    <link rel="stylesheet" crossorigin href="/assets/main-C_57BUjm.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
     <div id="app"></div>
