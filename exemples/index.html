@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Arbres généalogiques d’exemple, à explorer sans fichier · gen.ici.be</title>
+<meta name="description" content="Deux arbres réels pour essayer gen.ici.be sans fichier GEDCOM : ceux d’Olav V et de Franklin D. Roosevelt, avec carte animée, récit, éventail et statistiques." />
+<link rel="canonical" href="https://gen.ici.be/exemples/" />
+<link rel="alternate" hreflang="fr" href="https://gen.ici.be/exemples/" />
+<link rel="alternate" hreflang="nl" href="https://gen.ici.be/nl/voorbeelden/" />
+<link rel="alternate" hreflang="en" href="https://gen.ici.be/en/examples/" />
+<link rel="alternate" hreflang="x-default" href="https://gen.ici.be/en/examples/" />
+<link rel="icon" href="/icon.svg" type="image/svg+xml" />
+<meta name="theme-color" content="#1f379f" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="gen.ici.be" />
+<meta property="og:url" content="https://gen.ici.be/exemples/" />
+<meta property="og:title" content="Arbres généalogiques d’exemple, à explorer sans fichier" />
+<meta property="og:description" content="Deux arbres réels pour essayer gen.ici.be sans fichier GEDCOM : ceux d’Olav V et de Franklin D. Roosevelt, avec carte animée, récit, éventail et statistiques." />
+<meta property="og:image" content="https://gen.ici.be/partage.jpg" />
+<script>try { const t = JSON.parse(localStorage.getItem('lignees.theme')); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t } catch {}</script>
+<style>@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(/assets/inter-latin-wght-normal-Dx4kXJAl.woff2) format("woff2")}@font-face{font-family:Fraunces;font-weight:600;font-display:swap;src:url(/assets/fraunces-latin-600-normal-BFCDtZfi.woff2) format("woff2")}/* Les pages d'exemple en HTML : elles ne chargent rien d'autre que ces règles, les polices et les portraits */
+:root { --fond: #e6ebf8; --papier: #fff; --texte: #111827; --doux: #4b5563; --accent: #1f379f; --sur-accent: #fff; --trait: #dfe4f0; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --fond: #0c1020; --papier: #171a21; --texte: #e6e8ee; --doux: #9aa3b2; --accent: #8fa2ff; --sur-accent: #0b1020; --trait: #2a2f3a; color-scheme: dark; } }
+:root[data-theme="dark"] { --fond: #0c1020; --papier: #171a21; --texte: #e6e8ee; --doux: #9aa3b2; --accent: #8fa2ff; --sur-accent: #0b1020; --trait: #2a2f3a; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 1.03rem/1.6 Inter, system-ui, sans-serif; }
+a { color: var(--accent); text-underline-offset: 3px; }
+h1, h2, h3 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 5vw, 2.9rem); }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.15rem; margin-top: 14px; }
+p { margin: 0; text-wrap: pretty; }
+.tete { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; background: var(--papier); border-bottom: 1px solid var(--trait); }
+.tete svg { display: block; height: 38px; width: auto; }
+:root[data-theme="dark"] .tete svg { filter: brightness(1.6); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tete svg { filter: brightness(1.6); } }
+.tete nav { display: flex; gap: 4px; font-size: 0.86rem; font-weight: 600; }
+.tete nav > * { min-width: 44px; padding: 10px 6px; text-align: center; text-decoration: none; }
+main { max-width: 920px; margin: 0 auto; padding: 28px 20px 40px; display: flex; flex-direction: column; gap: 24px; }
+section, article { background: var(--papier); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+.ouverture, article { flex-direction: row; gap: 28px; align-items: flex-start; }
+.ouverture > div, article > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.ouverture img, article img { flex: none; height: auto; border-radius: 12px; }
+.annees, .note, footer { color: var(--doux); }
+.chapeau { font-size: 1.12rem; }
+.cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px; }
+article { gap: 20px; }
+.bouton { display: inline-block; padding: 10px 20px; border-radius: 9px; background: var(--accent); color: var(--sur-accent); font-weight: 600; text-decoration: none; }
+.bouton:hover { filter: brightness(1.12); }
+.essais { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+.essais a { display: flex; flex-direction: column; height: 100%; padding: 12px 16px; border: 1px solid var(--trait); border-radius: 10px; color: inherit; text-decoration: none; }
+.essais a:hover { border-color: var(--accent); }
+.essais strong { color: var(--accent); }
+.essais span { font-size: 0.94rem; line-height: 1.45; }
+dl { margin: 0; }
+dt { font-weight: 600; }
+dd { margin: 0 0 12px; }
+.recit { max-width: none; }
+.recit p { max-width: 72ch; }
+footer { max-width: 920px; margin: 0 auto; padding: 0 20px 32px; font-size: 0.9rem; }
+@media (max-width: 600px) { .ouverture { flex-direction: column; } .ouverture img { width: 140px; } article img { width: 90px; } section, article { padding: 20px 18px; } }
+</style>
+</head>
+<body>
+<header class="tete"><a href="/" aria-label="gen.ici.be"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 300" role="img" aria-label="gen"><path fill="#1f379f" d="M132 0H200V200C200 255.23 155.23 300 100 300H20V232H100C117.67 232 132 217.67 132 200V194.77C121.95 198.16 111.19 200 100 200C44.77 200 0 155.23 0 100C0 44.77 44.77 0 100 0C111.19 0 121.95 1.84 132 5.23ZM132 100C132 82.33 117.67 68 100 68C82.33 68 68 82.33 68 100C68 117.67 82.33 132 100 132C117.67 132 132 117.67 132 100Z"/><path fill="#e8442e" d="M356 100C356 103.72 355.8 107.39 355.4 111H225.94C230.43 123.25 242.19 132 256 132H350.77C337.43 171.53 300.04 200 256 200C200.77 200 156 155.23 156 100C156 44.77 200.77 0 256 0C311.23 0 356 44.77 356 100ZM286.06 89C281.57 76.75 269.81 68 256 68C242.19 68 230.43 76.75 225.94 89Z"/><path fill="#f6b23c" d="M512 100V200H444V100C444 82.33 429.67 68 412 68C394.33 68 380 82.33 380 100V200H312V0H380V5.23C390.05 1.84 400.81 0 412 0C467.23 0 512 44.77 512 100Z"/><path fill="#5b1238" d="M200 17.14V182.86C173.45 164.88 156 134.48 156 100C156 65.52 173.45 35.12 200 17.14Z"/><path fill="#c4261a" d="M356 100C356 103.72 355.8 107.39 355.4 111H312V17.14C338.55 35.12 356 65.52 356 100ZM312 132H350.77C343.71 152.91 329.93 170.72 312 182.86V132Z"/></svg></a>
+<nav><b>FR</b><a href="/nl/voorbeelden/" hreflang="nl" title="Nederlands">NL</a><a href="/en/examples/" hreflang="en" title="English">EN</a></nav></header>
+<main>
+<h1>Arbres généalogiques d’exemple, à explorer sans fichier</h1>
+<p class="chapeau">Pas besoin de GEDCOM pour essayer gen.ici.be : ces deux arbres réels s’ouvrent en un clic, avec toutes les pages du site.</p>
+<div class="cartes"><article><img src="/exemples/olav.webp" alt="Olav V" width="120" height="150" /><div><h2><a href="/exemples/olav-v/">Olav V</a></h2><p class="annees">Roi de Norvège, 1903–1991</p><p>Sept siècles d’histoire, de Robert Bruce à la reine Victoria, en passant par un tailleur de Pau.</p><p><a class="bouton" href="/?exemple=olav&amp;lang=fr#/">Explorer cet arbre</a></p></div></article>
+<article><img src="/exemples/roosevelt.webp" alt="Franklin D. Roosevelt" width="120" height="150" /><div><h2><a href="/exemples/franklin-roosevelt/">Franklin D. Roosevelt</a></h2><p class="annees">Président des États-Unis, 1882–1945</p><p>Des marchands, des marins et des colons, partis d’Angleterre et des Pays-Bas pour le Massachusetts et New York.</p><p><a class="bouton" href="/?exemple=roosevelt&amp;lang=fr#/">Explorer cet arbre</a></p></div></article></div>
+<section><h2>Ce que vous pourrez y voir</h2><dl><dt>L’Épopée</dt><dd>Les ancêtres naissent, travaillent et voyagent sur une carte animée.</dd><dt>La carte</dt><dd>Tous les lieux de l’arbre, siècle par siècle.</dd><dt>Le récit</dt><dd>L’histoire de la famille, écrite en phrases à partir des dates et des lieux.</dd><dt>L’éventail</dt><dd>Dix générations d’un coup d’œil, avec les branches qui s’arrêtent.</dd><dt>Les statistiques</dt><dd>Âge au mariage, longévité, prénoms, nombre d’enfants.</dd><dt>L’affiche</dt><dd>Un arbre à imprimer, du A4 au A0, en PDF.</dd></dl></section>
+<section class="appel"><h2>Et votre arbre ?</h2>
+<p>Déposez un fichier GEDCOM de Geneanet, MyHeritage, Ancestry, Heredis ou Gramps : tout ce que vous voyez ici se fait aussi avec vos ancêtres. C’est gratuit, sans compte, et le fichier reste dans votre navigateur.</p>
+<p><a class="bouton" href="/?lang=fr">Ouvrir mon arbre</a></p></section>
+</main>
+<footer>Données de Wikidata (CC0), portraits du domaine public de Wikimedia Commons. <a href="/?lang=fr#/apropos">À propos et confidentialité</a></footer>
+</body>
+</html>
