@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1f379f" />
+    <meta name="description" content="Explore your family tree and its sources from a GEDCOM file. The file stays in your browser." />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-masque-512.png" />
+    <link rel="canonical" href="https://gen.ici.be/en/" />
+    <link rel="alternate" hreflang="fr" href="https://gen.ici.be/" />
+    <link rel="alternate" hreflang="nl" href="https://gen.ici.be/nl/" />
+    <link rel="alternate" hreflang="en" href="https://gen.ici.be/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://gen.ici.be/en/" />
+    <title>gen.ici.be: explore your family tree (GEDCOM)</title>
+    <!-- Clair ou sombre, si le visiteur a choisi (src/lib/theme.ts) : avant le premier affichage, pour que la page ne clignote pas -->
+    <script>try { const t = JSON.parse(localStorage.getItem('lignees.theme')); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t } catch {}</script>
+    <!-- Le texte de l'accueil (src/pages/exemples.ts) sert à qui lit la page sans JavaScript ; sinon, le site prend sa place -->
+    <script>document.documentElement.classList.add('js')</script>
+    <style>.js .sans-js{display:none}</style>
+    <!-- Carte de partage ; l'image vient de scripts/carte-partage.html. Les réseaux ignorent ce qui suit le # : une seule carte par langue pour tout le site -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="gen.ici.be" />
+    <meta property="og:url" content="https://gen.ici.be/en/" />
+    <meta property="og:title" content="Explore your tree, trace its sources" />
+    <meta property="og:description" content="Maps, stories, migrations, statistics: gen.ici.be brings your GEDCOM file to life. Free, and the file stays in your browser." />
+    <meta property="og:image" content="https://gen.ici.be/partage-en.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The “gen” logo and a family tree as a fan chart, one colour per branch" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/main-skgYlItZ.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/qrcode-SRDddYVZ.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-CBKs1-hm.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <div id="app"><main class="sans-js"><h1>Explore your tree, trace its sources</h1>
+<p>Maps, stories, migrations, statistics: gen.ici.be brings your GEDCOM file to life, and shows what is sourced and what is still to be found.</p>
+<h2>No file to hand?</h2>
+<ul><li><a href="/en/examples/olav-v/">The family tree of Olav V, King of Norway</a> : Seven centuries of history, from Robert the Bruce to Queen Victoria, by way of a tailor from Pau.</li><li><a href="/en/examples/franklin-roosevelt/">The family tree of Franklin D. Roosevelt</a> : Merchants, sailors and settlers who left England and the Netherlands for Massachusetts and New York.</li></ul>
+<p><a href="/exemples/" hreflang="fr">Français</a> · <a href="/nl/voorbeelden/" hreflang="nl">Nederlands</a> · <a href="/en/examples/" hreflang="en">English</a></p>
+<noscript><p>The site needs JavaScript to read your tree.</p></noscript></main></div>
+  </body>
+</html>

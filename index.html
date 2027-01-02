@@ -8,13 +8,17 @@
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/icon-masque-512.png" />
     <link rel="canonical" href="https://gen.ici.be/" />
+    <link rel="alternate" hreflang="fr" href="https://gen.ici.be/" />
+    <link rel="alternate" hreflang="nl" href="https://gen.ici.be/nl/" />
+    <link rel="alternate" hreflang="en" href="https://gen.ici.be/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://gen.ici.be/en/" />
     <title>gen.ici.be : explorez votre arbre généalogique (GEDCOM)</title>
     <!-- Clair ou sombre, si le visiteur a choisi (src/lib/theme.ts) : avant le premier affichage, pour que la page ne clignote pas -->
     <script>try { const t = JSON.parse(localStorage.getItem('lignees.theme')); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t } catch {}</script>
     <!-- Le texte de l'accueil (src/pages/exemples.ts) sert à qui lit la page sans JavaScript ; sinon, le site prend sa place -->
     <script>document.documentElement.classList.add('js')</script>
     <style>.js .sans-js{display:none}</style>
-    <!-- Carte de partage ; l'image vient de scripts/carte-partage.html. Les réseaux ignorent ce qui suit le # : une seule carte pour tout le site -->
+    <!-- Carte de partage ; l'image vient de scripts/carte-partage.html. Les réseaux ignorent ce qui suit le # : une seule carte par langue pour tout le site -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="gen.ici.be" />
     <meta property="og:url" content="https://gen.ici.be/" />
@@ -27,9 +31,9 @@
     <meta property="og:image:alt" content="Le logo « gen » et un arbre généalogique en éventail, une couleur par branche" />
     <meta property="og:locale" content="fr_BE" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/main-Bwe3L50f.js"></script>
+    <script type="module" crossorigin src="/assets/main-skgYlItZ.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/qrcode-SRDddYVZ.js">
-    <link rel="stylesheet" crossorigin href="/assets/main-A2gsRtHT.css">
+    <link rel="stylesheet" crossorigin href="/assets/main-CBKs1-hm.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
     <div id="app"><main class="sans-js"><h1>Explorez votre arbre, retrouvez ses sources</h1>

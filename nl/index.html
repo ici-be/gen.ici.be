@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1f379f" />
+    <meta name="description" content="Verken je stamboom en de bronnen ervan met een GEDCOM-bestand. Het bestand blijft in je browser." />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-masque-512.png" />
+    <link rel="canonical" href="https://gen.ici.be/nl/" />
+    <link rel="alternate" hreflang="fr" href="https://gen.ici.be/" />
+    <link rel="alternate" hreflang="nl" href="https://gen.ici.be/nl/" />
+    <link rel="alternate" hreflang="en" href="https://gen.ici.be/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://gen.ici.be/en/" />
+    <title>gen.ici.be: verken je stamboom (GEDCOM)</title>
+    <!-- Clair ou sombre, si le visiteur a choisi (src/lib/theme.ts) : avant le premier affichage, pour que la page ne clignote pas -->
+    <script>try { const t = JSON.parse(localStorage.getItem('lignees.theme')); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t } catch {}</script>
+    <!-- Le texte de l'accueil (src/pages/exemples.ts) sert à qui lit la page sans JavaScript ; sinon, le site prend sa place -->
+    <script>document.documentElement.classList.add('js')</script>
+    <style>.js .sans-js{display:none}</style>
+    <!-- Carte de partage ; l'image vient de scripts/carte-partage.html. Les réseaux ignorent ce qui suit le # : une seule carte par langue pour tout le site -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="gen.ici.be" />
+    <meta property="og:url" content="https://gen.ici.be/nl/" />
+    <meta property="og:title" content="Verken je stamboom, vind de bronnen terug" />
+    <meta property="og:description" content="Kaarten, verhalen, migraties, statistieken: gen.ici.be brengt je GEDCOM-bestand tot leven. Gratis, en het bestand blijft in je browser." />
+    <meta property="og:image" content="https://gen.ici.be/partage-nl.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Het logo “gen” en een stamboom als waaier, één kleur per tak" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/main-skgYlItZ.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/qrcode-SRDddYVZ.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-CBKs1-hm.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <div id="app"><main class="sans-js"><h1>Verken je stamboom, vind de bronnen terug</h1>
+<p>Kaarten, verhalen, migraties, statistieken: gen.ici.be laat je GEDCOM-bestand spreken en toont wat een bron heeft en wat nog niet.</p>
+<h2>Geen bestand bij de hand?</h2>
+<ul><li><a href="/nl/voorbeelden/olav-v/">De stamboom van Olav V, koning van Noorwegen</a> : Zeven eeuwen geschiedenis, van Robert the Bruce tot koningin Victoria, met onderweg een kleermaker uit Pau.</li><li><a href="/nl/voorbeelden/franklin-roosevelt/">De stamboom van Franklin D. Roosevelt</a> : Kooplieden, zeelui en kolonisten die uit Engeland en Nederland naar Massachusetts en New York trokken.</li></ul>
+<p><a href="/exemples/" hreflang="fr">Français</a> · <a href="/nl/voorbeelden/" hreflang="nl">Nederlands</a> · <a href="/en/examples/" hreflang="en">English</a></p>
+<noscript><p>De site heeft JavaScript nodig om je stamboom te lezen.</p></noscript></main></div>
+  </body>
+</html>
